@@ -9,3 +9,7 @@ node_modules
 
 # DS Store
 .DS_STORE
+
+# cypress
+cypress/videos/
+cypress/screenshots/

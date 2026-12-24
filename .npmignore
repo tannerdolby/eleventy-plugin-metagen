@@ -1,6 +1,7 @@
 # Cypress tests
 cypress/
 cypress.json
+cypress.config.js
 tests/
 
 # 11ty site output
